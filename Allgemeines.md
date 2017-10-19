@@ -29,7 +29,7 @@ Zwischen 2. und 3. Semester und zwischen 3. und 4. Semester gibt es jeweils eine
 Dipl. Gestalter/in HF, Fachrichtung Kommunikationsdesign, Vertiefungsrichtung Interaction Design
 
 ### Selbstständiges Studium (Hausaufgaben)
-Der Zeitaufwand für selbstständige Arbeiten wird im Durchschnitt pro Woche etwas 12h für einen durchschnittlich starken Studenten sein. 
+Der Zeitaufwand für selbstständige Arbeiten wird im Durchschnitt pro Woche etwas 12h sein (bei durchschnittlicher Eignung).
 
 ### Thesis
 In der ersten Hälfte des 5. Semesters muss vom Studenten eine Thesis eingereicht werden. Diese hat einen theoretischen Schwerpunkt, auf dem im 6. Semester dann die praktische Diplomarbeit basiert. Die Thesis wird für das Diplom gewertet.
