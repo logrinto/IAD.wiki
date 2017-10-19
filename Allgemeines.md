@@ -19,11 +19,17 @@ maximal 18 Schüler
 ### Milestones im Lehrgang
 Nach 1. Semester gibt es eine  Prüfung über das vergangene Semester. Im 5. Semester muss eine Thesis abgegeben werden, welche als Voraussetzung für den Diplomzugang im 6. Semester steht.
 
+### Laptop
+Es gibt eine Laptop-Pflicht für Schüler. 
+
 ### Projektwochen
 Zwischen 2. und 3. Semester und zwischen 3. und 4. Semester gibt es jeweils eine Projektwoche.
 
 ### Abschluss
 Dipl. Gestalter/in HF, Fachrichtung Kommunikationsdesign, Vertiefungsrichtung Interaction Design
+
+### Selbstständiges Studium
+Schüler müssen mit bis zu 12h selbstständigem Studium pro Woche rechnen.
 
 ### Formale Grundsätze
 Alle Inhalte/Arbeiten, die von Schülern erarbeitet werden stehen unter freien Lizenzen. Die Lehrpersonen werden ermutigt ihre Materialien unter freien Lizenzen zur verfügung zu stellen.
