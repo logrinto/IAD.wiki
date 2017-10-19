@@ -28,8 +28,9 @@ Zwischen 2. und 3. Semester und zwischen 3. und 4. Semester gibt es jeweils eine
 ### Abschluss
 Dipl. Gestalter/in HF, Fachrichtung Kommunikationsdesign, Vertiefungsrichtung Interaction Design
 
-### Selbstständiges Studium
-Schüler müssen mit bis zu 12h selbstständigem Studium pro Woche rechnen.
+### Selbstständiges Studium (Hausaufgaben)
+Der Zeitaufwand für selbstständige Arbeiten wird im Durchschnitt pro Woche etwas 12h für einen durchschnittlich starken Studenten sein. 
+
 
 ### Formale Grundsätze
 Alle Inhalte/Arbeiten, die von Schülern erarbeitet werden stehen unter freien Lizenzen. Die Lehrpersonen werden ermutigt ihre Materialien unter freien Lizenzen zur verfügung zu stellen.
