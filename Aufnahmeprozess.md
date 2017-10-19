@@ -1,7 +1,6 @@
 
 
 ### Ablauf
-
 | Task                          | Tag | Wochentag | 
 |-------------------------------|-----|-----------| 
 | Anmeldeschluss                | 0   | Fr        | 
@@ -11,3 +10,6 @@
 | Bewertung Hausaufgabe         | 28  | Fr        | 
 | Aufgebot Zulassungsgespräche  | 34  | Do        | 
 | Zulassungsgespräche           | 45  | Mo        | 
+| Bescheid Aufnahme/Absage      | 47  | Mi        | 
+| Start Ausbildung              | 147 | Fr        | 
+
