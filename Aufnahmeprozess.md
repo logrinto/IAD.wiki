@@ -13,6 +13,6 @@
 | Bescheid Aufnahme/Absage      | 105           |     | 10.05.19 | 
 | Start Ausbildung              | 0             |     | 23.08.19 | 
 
-* Angaben ohne Gewähr
+\* Angaben ohne Gewähr
 
 
