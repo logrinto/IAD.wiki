@@ -1,21 +1,11 @@
 # Elektronik
 
-<style>
-.img-box {
-  float: left;
-  width; 30%;
-}
 
-.img-box:after {
-  content: "";
-  display: table;
-  clear: both;
-}
+| Test  | B | 
+|-------|---| 
+| ![Cable Stripper](./img/material/Cable-Stripper.jpg)  | C | 
+| Test  | C | 
 
-</style>
 
-<div class="img-box">
 
-![Cable Stripper](./img/material/Cable-Stripper.jpg)
 
-</div>
