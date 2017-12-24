@@ -1,4 +1,3 @@
-# Elektronik
 
 
 | # | Product                                                                | Image                                                  |
