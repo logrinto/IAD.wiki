@@ -15,5 +15,7 @@
 </style>
 
 <div class="img-box">
+
 ![Cable Stripper](./img/material/Cable-Stripper.jpg)
+
 </div>
