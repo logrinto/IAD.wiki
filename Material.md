@@ -1,2 +1,2 @@
 Kasten für Material
-https://signalwerk.github.io/label-maker/?height=130&isUiVisible=0&printscale=104.65&text=%23%20SH%0A----%0A%23%20interaction%20design%0A----%0A----%0ADieser%20Kasten%20beinhaltet%20Material%20der%20HF%20Interaction%20Design.%20%0ABitte%20keine%20Gegenst%C3%A4nde%20entnehmen.%20Danke.%20%0AStefan%20Huber%20%2B41%2078%20744%2037%2038&top=3&width=90
+* [Label für Kasten](https://signalwerk.github.io/label-maker/?height=130&isUiVisible=0&printscale=104.65&text=%23%20SH%0A----%0A%23%20interaction%20design%0A----%0A----%0ADieser%20Kasten%20beinhaltet%20Material%20der%20HF%20Interaction%20Design.%20%0ABitte%20keine%20Gegenst%C3%A4nde%20entnehmen.%20Danke.%20%0AStefan%20Huber%20%2B41%2078%20744%2037%2038&top=3&width=90)
