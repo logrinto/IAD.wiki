@@ -36,3 +36,10 @@
 | 100   | Metal Film Resistor – 4.7k ohm – 0.25W – 1%             | ![example](./img/material/film-resistor.jpg)           |
 | 40    | Toggle Switch – ON/OFF 2 Position                       | ![example](./img/material/Toggle-Switch.jpg)           |
 | 140   | Push Button – 16mm square shape – non locking with green light – 4pins | ![example](./img/material/button-switch.jpg)           |
+
+
+## Rückmeldung
+* Kabel: f2f keine weiteren, f2m sparsam, m2m brauchts viele
+* Servos: die billigen sind voll ok, es braucht eher etwas mehr
+* Lautsprecher: Wie bei den Kindern kommen diese auch bei den Erwachsenen sehr gut an
+* Bastelmaterial: war richtig gut so ... Verbrauch aus meinem Bedarf ist mit Erhalt Leonardo-Board abgedeckt.
