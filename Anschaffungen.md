@@ -1,4 +1,5 @@
-## Edition Digital Culture
+## Bücher/eBooks
+### Edition Digital Culture
 * [Public Domain
 ](https://www.merianverlag.ch/produkt/kultur-und-gesellschaft/public-domain/68ec7f21-947a-4478-bcad-b2fd2c2a643a.html
 )
@@ -8,6 +9,6 @@
 * [Digital Kids
 ](https://www.merianverlag.ch/produkt/kultur-und-gesellschaft/digital-kids/47bc2dd4-2abc-49c9-a1f7-be7a1a21cba8.html)
 
-## Weitere
+### Weitere
 * [Design Systems](https://www.smashingmagazine.com/printed-books/design-systems/)
 * [A Book Apart](https://abookapart.com/)
