@@ -30,7 +30,7 @@ Join our Facebook Group
 
 ```
 
-~~~
+<hr/>
 
 ```
 On Wed, May 9, 2018 at 03:38 pm, <sh@signalwerk.ch> Stefan Huber wrote:
@@ -49,7 +49,7 @@ Stefan Huber
 
 ```
 
-~~~
+<hr/>
 
 ```
 
@@ -78,7 +78,7 @@ Join our Facebook Group
 
 ```
 
-~~~
+<hr/>
 
 ```
 On Fri, May 4, 2018 at 06:19 pm, <stefan.huber@sfgz.ch> Stefan Huber wrote:
@@ -109,3 +109,5 @@ We have received a request from an institution for a price quote.
 
 The Sketch Team
 ```
+
+<hr/>
