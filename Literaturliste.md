@@ -1,6 +1,9 @@
 ((noch im Aufbau))
 
-### Fachliteratur
+## Fachliteratur
+
+### Anschauffung
+
 | Titel                                                                                                                                            | Type  | Currency | Price | 
 |:---------|-------|----------|-------:| 
 | [A Book Apart – Standards Collection](https://abookapart.com/)                                                                                   | ebook | USD      | 228.8 | 
