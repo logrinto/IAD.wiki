@@ -14,6 +14,6 @@
 | [Machines and Robots](https://www.merianverlag.ch/produkt/kultur-und-gesellschaft/machines-and-robots/7b4e1fde-fac1-4647-b0c9-24384c565f63.html) | book  | CHF      | 20    | 
 | [Digital Kids](https://www.merianverlag.ch/produkt/kultur-und-gesellschaft/digital-kids/47bc2dd4-2abc-49c9-a1f7-be7a1a21cba8.html)               | book  | CHF      | 20    | 
 | [CSS Secrets: Better Solutions to Everyday Web Design Problems ](https://www.oreilly.de/buecher/12468/9783960090250-css-secrets.html)            | ebook | EUR      | 27.99 | 
-
+| [Linotype Film](https://shop.linotypefilm.com/products/linotype-the-film-blu-ray-digipak) | Blu-ray | USD | 19.95 |
 
 Achtung! Illegale Inhalte wie die der [Library Genesis](https://sites.google.com/site/themetalibrary/library-genesis) verstossen gegen Schweizer Recht und sind somit nicht zu beziehen! Auch wissenschaftliche Publikationen von [Sci-Hub](https://www.google.ch/search?q=sci+hub) sind illegal.
