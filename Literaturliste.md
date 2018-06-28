@@ -17,3 +17,16 @@
 | [Linotype Film](https://shop.linotypefilm.com/products/linotype-the-film-blu-ray-digipak) | Blu-ray | USD | 19.95 |
 
 Achtung! Illegale Inhalte wie die der [Library Genesis](https://sites.google.com/site/themetalibrary/library-genesis) verstossen gegen Schweizer Recht und sind somit nicht zu beziehen! Auch wissenschaftliche Publikationen von [Sci-Hub](https://www.google.ch/search?q=sci+hub) sind illegal.
+
+
+
+Fr. 60.– Oblique Strategies – https://www.enoshop.co.uk/product/oblique-strategies?filter=Oblique%20Strategies
+
+Wissenschaftliches Arbeiten
+Methodenwissen für das Bachelor-, Master- und Promotionsstudium
+
+https://www.orellfuessli.ch/shop/home/rubrikartikel/ID39474333.html?ProvID=10917751
+
+Anfertigung wissenschaftlicher Arbeiten
+Ein prozessorientierter Leitfaden zur Erstellung von Bachelor-, Master- und Diplomarbeiten. Mit Online-Service
+https://www.orellfuessli.ch/shop/home/suchartikel/anfertigung_wissenschaftlicher_arbeiten/alfred_brink/EAN9783658025106/ID35351600.html
