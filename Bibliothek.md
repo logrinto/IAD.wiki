@@ -5,7 +5,7 @@
 ## Books
 * [Oblique Strategies](https://www.enoshop.co.uk/product/oblique-strategies?filter=Oblique%20Strategies)
 * [Denkwerkzeuge](https://www.creaffective.de/de/veroeffentlichungen/buch-denkwerkzeuge/)
-
+* Yearbook of Type 3
 
 ## Filme
 * [Digital – Making Faces: Metal Type in the 21st Century](https://vimeo.com/ondemand/makingfaces)
