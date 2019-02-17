@@ -1,6 +1,7 @@
 ## eBooks
 * [Design Systems](https://www.smashingmagazine.com/printed-books/design-systems/)
 * [A Book Apart – Standards Collection](https://abookapart.com/)    
+* NZZ Libro – 9.7.2018
 
 ## Books
 * [Oblique Strategies](https://www.enoshop.co.uk/product/oblique-strategies?filter=Oblique%20Strategies)
