@@ -1,7 +1,7 @@
 ## eBooks
 * [Design Systems](https://www.smashingmagazine.com/printed-books/design-systems/)
 * [A Book Apart – Standards Collection](https://abookapart.com/)    
-* NZZ Libro – 9.7.2018
+* [Agenda für eine digitale Demokratie](http://www.nzz-libro.ch/agenda-fuer-eine-digitale-demokratie-chancen-gefahren-szenarien-partiziaption-evoting-politik.html)
 
 ## Books
 * [Oblique Strategies](https://www.enoshop.co.uk/product/oblique-strategies?filter=Oblique%20Strategies)
