@@ -18,3 +18,6 @@
 
 ## Zulassungsgespräche
 Abstand zwischen Personen: 45 min. Zeit für Präsentation: etwa 7 – 10 min. Zeit für Gespräch: 15 – 20 min.
+Vergütung für Experten: 60.–/h
+
+
