@@ -1,5 +1,19 @@
-## FAQ – Frequently asked questions 
+# FAQ – Frequently asked questions 
 
+## Zulassungsverfahren
+
+### Kann ich die Bewerbung oder das Portfolio digital abgeben?
+#### Anmeldeformular 
+Das Anmeldeformular sollte per Post oder E-Mail beim Sekretariat zusammen mit dem Portfolio(-Link) eintreffen. Bitte alle Sendungen an Yvonne Koppitsch <Yvonne.Koppitsch@sfgz.zh.ch>.
+
+#### Portfolio
+Ein Portfolio kann sowohl online (Website), digital (USB-Stick/Download-Link) oder traditionell als Papier eingereicht werden. Bei Online-Abgabe sollte sichergestellt sein, dass von der Abgabe bis zum Abschluss des Aufnahmeverfahrens die Daten online bleiben. Also bitte keine Hoster verwenden, die Daten zeitnah wieder löschen (wie zum Beispiel bei free WeTransfer).
+Sollten mehrere Portfolio-Kanäle kommuniziert werden (Web, PDF, ...) so wird derjenige Kanal berücksichtigt, welcher der Jury angebracht erscheint. 
+
+
+
+
+## Studium
 
 ### Arbeiten die Dozenten in den Bereichen welche sie auch unterrichten?
 Ja. Unsere Dozenten sind Berufsleute.
