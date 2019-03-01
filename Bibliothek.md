@@ -1,5 +1,5 @@
 ## Bücher
-* [Buch – Oblique Strategies](https://www.enoshop.co.uk/product/oblique-strategies?filter=Oblique%20Strategies)
+* [Box – Oblique Strategies](https://www.enoshop.co.uk/product/oblique-strategies?filter=Oblique%20Strategies)
 * [Buch – Denkwerkzeuge](https://www.creaffective.de/de/veroeffentlichungen/buch-denkwerkzeuge/)
 * [Buch – Yearbook of Type 3](https://www.slanted.de/en/product/yearbook-of-type-iii/)
 * [eBook – Design Systems](https://www.smashingmagazine.com/printed-books/design-systems/)
