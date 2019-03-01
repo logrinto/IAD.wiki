@@ -6,7 +6,7 @@
 ## Books
 * [Oblique Strategies](https://www.enoshop.co.uk/product/oblique-strategies?filter=Oblique%20Strategies)
 * [Denkwerkzeuge](https://www.creaffective.de/de/veroeffentlichungen/buch-denkwerkzeuge/)
-* [Yearbook of Type 3](https://web.archive.org/web/20190301130421/https://www.slanted.de/en/product/yearbook-of-type-iii/)
+* [Yearbook of Type 3](https://www.slanted.de/en/product/yearbook-of-type-iii/)
 
 ## Filme
 * [Mensch 2.0 - NZZ Format](https://www.orellfuessli.ch/shop/home/artikeldetails/ID28085112.html)
