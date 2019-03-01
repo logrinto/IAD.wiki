@@ -19,5 +19,5 @@ Bitte Medien maximal 2 Wochen ausleihen.
 
 | Ausleihdatum | Person       | Werk                                       | Rückgabedatum | 
 |--------------|--------------|--------------------------------------------|---------------| 
-| 1.1.2019     | Stefan Huber | Yearbook of Type 3 ((Beispiel))            | 2.1.2019      | 
+| 1.1.2019     | Stefan Huber | **Yearbook of Type 3** ((Beispiel))        | 2.1.2019      | 
 
