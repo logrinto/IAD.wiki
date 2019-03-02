@@ -3,7 +3,7 @@
 * [Buch – Denkwerkzeuge](https://www.creaffective.de/de/veroeffentlichungen/buch-denkwerkzeuge/)
 * [Buch – Yearbook of Type 3](https://www.slanted.de/en/product/yearbook-of-type-iii/)
 * [eBook – Design Systems](https://www.smashingmagazine.com/printed-books/design-systems/)
-* [eBook – A Book Apart – Standards Collection](https://abookapart.com/)    
+* [eBook – A Book Apart – Standards Collection](https://abookapart.com/) → [Lizenz](https://github.com/logrinto/IAD/wiki/A-Book-Apart-%E2%80%93-Lizenz)
 * [eBook – Agenda für eine digitale Demokratie](http://www.nzz-libro.ch/agenda-fuer-eine-digitale-demokratie-chancen-gefahren-szenarien-partiziaption-evoting-politik.html)
 
 ## Filme
