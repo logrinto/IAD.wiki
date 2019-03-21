@@ -7,10 +7,11 @@
 | Sichtung/Bewertung Portfolios | 155           | bis | 21.03.19 | 
 | Versand Hausaufgabe           | 154           |     | 22.03.19 | 
 | Abgabetermin Hausaufgabe      | 133           |     | 12.04.19 | 
-| Bewertung Hausaufgabe         | 128           | bis | 17.04.19* | 
-| Aufgebot Zulassungsgespräche  | 127           |     | 18.04.19* | 
-| Zulassungsgespräche           | 109           | ab  | 06.05.19* | 
-| Bescheid Aufnahme/Absage      | 105           |     | 10.05.19* | 
+| Bewertung Hausaufgabe         |               | bis | 07.05.19* | 
+| Aufgebot Zulassungsgespräche  |               |     | 07.05.19* | 
+| Zulassungsgespräche           |               |     | 17.05.19* | 
+| Zulassungsgespräche           |               |     | 18.05.19* | 
+| Bescheid Aufnahme/Absage      |               |     | 21.05.19* | 
 | Start Ausbildung              | 0             |     | 23.08.19* | 
 
 \* Angaben ohne Gewähr – nicht offiziell kommuniziert
