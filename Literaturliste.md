@@ -26,3 +26,21 @@ https://www.orellfuessli.ch/shop/home/rubrikartikel/ID39474333.html?ProvID=10917
 Anfertigung wissenschaftlicher Arbeiten
 Ein prozessorientierter Leitfaden zur Erstellung von Bachelor-, Master- und Diplomarbeiten. Mit Online-Service
 https://www.orellfuessli.ch/shop/home/suchartikel/anfertigung_wissenschaftlicher_arbeiten/alfred_brink/EAN9783658025106/ID35351600.html
+
+
+# Recommondations Interactive Things
+Quelle: https://10.interactivethings.com/
+
+* «Semiology of Graphics» by Jacques Bertin
+* «Designing Interactions» by Bill Moggridge
+* «About Face: The Essentials of Interaction Design» by Alan Cooper
+* «Total Interaction» by Gerhard Buurman
+* «Badass: Making Users Awesome» by Kathy Sierra
+* «Software Design Decoded» by Marian Petre and Andre van der Hoek
+* «Generative Gestaltung» by Hartmut Bohnacker, Benedikt Gross, Julia Laub, and Claudius Lazzeroni
+* «Understanding Comics» by Scott McCloud
+* «Thoughtless Acts» by Jane Fulton Suri and IDEO
+* «Make it So» by Nathan Shedroff and Christopher Noessel
+* «Laws of Simplicity» by John Maeda
+
+
