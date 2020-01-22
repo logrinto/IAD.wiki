@@ -23,9 +23,6 @@ Methodenwissen für das Bachelor-, Master- und Promotionsstudium
 
 https://www.orellfuessli.ch/shop/home/rubrikartikel/ID39474333.html?ProvID=10917751
 
-Anfertigung wissenschaftlicher Arbeiten
-Ein prozessorientierter Leitfaden zur Erstellung von Bachelor-, Master- und Diplomarbeiten. Mit Online-Service
-https://www.orellfuessli.ch/shop/home/suchartikel/anfertigung_wissenschaftlicher_arbeiten/alfred_brink/EAN9783658025106/ID35351600.html
 
 
 # Recommondations Interactive Things
