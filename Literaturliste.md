@@ -55,8 +55,8 @@
 | Felton Report 2014                      | Felton Nicholas               | Felton Nicholas                            | digital        | 
 | Mensch 2.0                              | Basil Gelpke, Alexander Kluge | NZZ Format – 3898485463                    | DVD            | 
 | Yearbook of Type 3                      | Lars Harmsen                  | Slanted Publishers – 978-3-9818296-2-4     | Buch           | 
-| Linotype                                | Douglas Wilson                | FilmBuff                                   | digital – film | 
-| Graphic Means                           | Briar Levit                   | Graphic Means                              | digital – film | 
+| Linotype                                | Douglas Wilson                | FilmBuff                                   | digital – Film | 
+| Graphic Means                           | Briar Levit                   | Graphic Means                              | digital – Film | 
 | Oblique Strategies | Brian Eno, Peter Schmidt | Shakedown Records Ltd. | Karten | 
-| Making Faces | Richard Kegler | P22 Type Foundry | digital | 
+| Making Faces | Richard Kegler | P22 Type Foundry | digital – Film | 
 | The Stroke | Gerrit Noordzij | Typotheque – 978–9490913908 | Buch | 
