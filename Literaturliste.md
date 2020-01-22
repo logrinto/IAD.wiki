@@ -32,6 +32,7 @@
 | You’re My Favorite Client                | Mike Monteiro                                                    | A Book Apart                    | digital        | 
 | Betriebswirtschaftslehre                 | Rahel Balmer-Zahnd, Vera Friedli, Renato C. Müller Vasquez Callo |  hep verlag – 978-3-0355-1361-5 | Buch & digital | 
 | Honorarsystem und Workflow               | Swiss Graphic Designers                                          | Swiss Graphic Designers         | Heft & Digital | 
+| Marketing & Werbung | Mario Neuhaus | Mario Neuhaus | Buch | 
 
 
 ## Ausleihe
