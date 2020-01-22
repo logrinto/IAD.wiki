@@ -56,4 +56,6 @@
 | Yearbook of Type 3                      | Lars Harmsen                  | Slanted Publishers – 978-3-9818296-2-4     | Buch           | 
 | Linotype                                | Douglas Wilson                | FilmBuff                                   | digital – film | 
 | Graphic Means                           | Briar Levit                   | Graphic Means                              | digital – film | 
-| Oblique Strategies | Brian Eno, Peter Schmidt | Shakedown Records Ltd. | Cards | 
+| Oblique Strategies | Brian Eno, Peter Schmidt | Shakedown Records Ltd. | Karten | 
+| Making Faces | Richard Kegler | P22 Type Foundry | digital | 
+| The Stroke | Gerrit Noordzij | Typotheque – 978–9490913908 | Buch | 
