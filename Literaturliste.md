@@ -1,3 +1,7 @@
+## Aktuelle ausleihen
+* Denkwerkzeuge → Pascale Anderegg
+
+
 
 ## Abgegebene Lehrmittel
 | Titel                                    | Autorenschaft                                                    | Publisher                       | Medium         | 
