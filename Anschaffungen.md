@@ -1,7 +1,7 @@
 ((noch im Aufbau))
 
 * The Cleaners – Film über Facebook's Saubermännchen
-
+* [Bi-Scriptual – Typography and Graphic Design with Multiple Script Systems](http://www.niggli.ch/en/bi-scriptual.html)
 
 
 ## Fachliteratur
