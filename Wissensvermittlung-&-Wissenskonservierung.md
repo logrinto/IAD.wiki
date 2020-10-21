@@ -5,3 +5,6 @@ Am 24.11.2017 hat Stefan Huber mit der Klasse über dieses Thema gesprochen. Ein
 * Studenten wünschen einen Kanal für die Kommunikation (nicht slack und Mail)
 * Allenfals Wiki
 * Studenten schreiben nun Ihre Notizen mit. Jeder für sich. Zum Beispiel: Evernote
+
+
+### Möglichkeiten Videos von Tals a
