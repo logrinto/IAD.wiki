@@ -7,4 +7,5 @@ Am 24.11.2017 hat Stefan Huber mit der Klasse über dieses Thema gesprochen. Ein
 * Studenten schreiben nun Ihre Notizen mit. Jeder für sich. Zum Beispiel: Evernote
 
 
-### Möglichkeiten Videos von Tals a
+### Möglichkeiten für Videos von Talks
+* [Instruction von Claude](https://scratchbook.ch/2019/01/vortragsaufzeichnung-und-videostreaming-im-eigenbau/)
