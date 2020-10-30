@@ -7,6 +7,7 @@
 * Meetup künden
 * Slack Rechnung/Admin
 * Github Rechnung/Admin
+* Arbeitslast in der IAD2019
 
 
 [GitHub-Account Alessandro](https://github.com/adistefa)
