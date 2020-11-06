@@ -1,7 +1,7 @@
 ### Übergabe Stefan → Alessandro
 
 
-## Themen · 
+## Themen · 20.11.2020 – 11:45–13:15
 * Arbeitslast in der IAD2019
 * [Meetup künden](https://www.meetup.com/Zurich-Web-Worknights/)
 * Slack Rechnung/Admin
