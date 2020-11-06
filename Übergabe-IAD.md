@@ -6,7 +6,7 @@
 * [Meetup künden](https://www.meetup.com/Zurich-Web-Worknights/)
 * Slack Rechnung/Admin
 
-## Themen · 6.11.2020
+## Themen · 6.11.2020 – 18:10–13:55
 * Anerkennungsverfahren 
 * Budget 2020/2021 → CHF 6000.– pro Kalenderjahr (nicht Schuljahr) und Klasse
 * [Budget Alumni](./Alumni-Vereinigung)
