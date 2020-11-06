@@ -1,9 +1,9 @@
 ### Übergabe Stefan → Alessandro
 
-## Themen
-* Anerkennungsverfahren
-* Budget 2020/2021
-* Marius 
+## Themen · 6.11.2020
+* Anerkennungsverfahren 
+* Budget 2020/2021 → CHF 6000.– pro Kalenderjahr (nicht Schuljahr) und Klasse
+* Marius Becker → darf im 5. Semester wieder einsteigen
 * [Budget Alumni](./Alumni-Vereinigung)
 * [Meetup künden](https://www.meetup.com/Zurich-Web-Worknights/)
 * Slack Rechnung/Admin
