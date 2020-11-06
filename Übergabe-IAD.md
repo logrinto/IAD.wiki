@@ -1,6 +1,7 @@
 ### Übergabe Stefan → Alessandro
 
 ## Themen
+* Anerkennungsverfahren
 * Budget 2020/2021
 * Marius 
 * [Budget Alumni](./Alumni-Vereinigung)
