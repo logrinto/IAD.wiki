@@ -4,7 +4,7 @@
 * Budget 2020/2021
 * Marius 
 * [Budget Alumni](./Alumni-Vereinigung)
-* Meetup künden
+* [Meetup künden](https://www.meetup.com/Zurich-Web-Worknights/)
 * Slack Rechnung/Admin
 * Arbeitslast in der IAD2019
 
