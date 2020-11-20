@@ -6,6 +6,7 @@
 * [Meetup künden](https://www.meetup.com/Zurich-Web-Worknights/)
 * Slack Rechnung/Admin
 * Website
+* Wiki
 
 ## Themen · 6.11.2020 – 18:10–13:55
 * Anerkennungsverfahren 
