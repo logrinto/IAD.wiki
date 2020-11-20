@@ -5,6 +5,7 @@
 * Arbeitslast in der IAD2019
 * [Meetup künden](https://www.meetup.com/Zurich-Web-Worknights/)
 * Slack Rechnung/Admin
+* Website
 
 ## Themen · 6.11.2020 – 18:10–13:55
 * Anerkennungsverfahren 
