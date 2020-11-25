@@ -1,12 +1,21 @@
 ### Übergabe Stefan → Alessandro
 
+### ToDo Stefan
+  * Bisherige Zeugnisse an Ale
+  * 8.12.2020 – 18:30 Infoabend
+  * [Meetup künden](https://www.meetup.com/Zurich-Web-Worknights/)
+  * Alessandro Di Stefano
 
-## Themen · 20.11.2020 – 11:45–13:15
-* Arbeitslast in der IAD2019
-* [Meetup künden](https://www.meetup.com/Zurich-Web-Worknights/)
+
+## Themen · 25.11.2020 – 16:00–13:15
+* Zeugnisse → Demo wie wurde das bisher gemacht.
+* [Meetup künden](https://www.meetup.com/Zurich-Web-Worknights/) → Zustimmung Ale.
+* Arbeitslast in der IAD2019 → Tracking der Arbeitslast
 * Slack Rechnung/Admin
-* Website
-* Wiki
+* Website → Ale kommt auf Stefan zu, wenn er eine Intro oder Infos braucht
+* Stundenplan → Ale kommt auf Stefan zu, wenn er eine Intro oder Infos braucht
+* Personenliste → Ale kommt auf Stefan zu, wenn er eine Intro oder Infos braucht
+* Wiki → was für Wiki-Seiten sind vorhanden
 
 ## Themen · 6.11.2020 – 18:10–13:55
 * Anerkennungsverfahren 
