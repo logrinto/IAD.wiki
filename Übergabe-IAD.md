@@ -4,10 +4,10 @@
   * Bisherige Zeugnisse an Ale
   * 8.12.2020 – 18:30 Infoabend
   * [Meetup künden](https://www.meetup.com/Zurich-Web-Worknights/)
-  * Alessandro Di Stefano
+  * Alessandro Di Stefano → Card Blanch Modul eintragen
 
 
-## Themen · 25.11.2020 – 16:00–13:15
+## Themen · 25.11.2020 – 16:00–17:30
 * Zeugnisse → Demo wie wurde das bisher gemacht.
 * [Meetup künden](https://www.meetup.com/Zurich-Web-Worknights/) → Zustimmung Ale.
 * Arbeitslast in der IAD2019 → Tracking der Arbeitslast
