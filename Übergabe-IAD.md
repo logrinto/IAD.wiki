@@ -11,7 +11,7 @@
 * Zeugnisse → Demo wie wurde das bisher gemacht.
 * [Meetup künden](https://www.meetup.com/Zurich-Web-Worknights/) → Zustimmung Ale.
 * Arbeitslast in der IAD2019 → Tracking der Arbeitslast
-* Slack Rechnung/Admin
+* Slack Rechnung/Admin → Ale überlegt sich bis FS2021 wie es mit Slack weiter geht
 * Website → Ale kommt auf Stefan zu, wenn er eine Intro oder Infos braucht
 * Stundenplan → Ale kommt auf Stefan zu, wenn er eine Intro oder Infos braucht
 * Personenliste → Ale kommt auf Stefan zu, wenn er eine Intro oder Infos braucht
